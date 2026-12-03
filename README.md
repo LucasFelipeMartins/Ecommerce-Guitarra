@@ -7,11 +7,13 @@ Escala Viva is a sales website for an online guitar course, with a clean, striki
 ## Estrutura
 
 ```
-index.html          página completa (HTML, CSS e JS)
-img/tagima-lg.webp  36 quadros da guitarra branca (alta resolução)
-img/tagima-sm.webp  36 quadros da guitarra branca (fundo)
-img/ibanez-lg.webp  36 quadros da guitarra marrom (alta resolução)
-img/ibanez-sm.webp  36 quadros da guitarra marrom (fundo)
+index.html            estrutura e conteúdo da página
+css/style.css         estilos, layout responsivo e transições
+js/main.js            animações por scroll, flipbook e guitarras de fundo
+img/tagima-lg.webp    36 quadros da guitarra branca (alta resolução)
+img/tagima-sm.webp    36 quadros da guitarra branca (fundo)
+img/ibanez-lg.webp    36 quadros da guitarra marrom (alta resolução)
+img/ibanez-sm.webp    36 quadros da guitarra marrom (fundo)
 ```
 
 ## Deploy na Vercel
